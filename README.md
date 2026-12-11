@@ -4,7 +4,7 @@
 
 Claude 桌面版、Codex 的会话备份工具：一键备份，换账号、换电脑后一键同步，接着聊。免费使用。
 
-这个仓库只用来发布安装包，不包含源代码。
+这个仓库只用来发布安装包。源代码公开在 [session-ark](https://github.com/QiuQiu0312/session-ark)。
 
 ## 下载
 
@@ -63,5 +63,5 @@ GitHub 在国内有时会比较慢，可以换个时间再试，或者联系给�
 
 ## 说明
 
-- 会话方舟免费使用，源代码暂不公开。
+- 会话方舟免费使用。源代码公开在 [session-ark](https://github.com/QiuQiu0312/session-ark)，使用 PolyForm 非商业许可证：个人、非商业用途可以随便用、改、分享，**禁止商用**。
 - 会话方舟是个人开发的第三方工具，和 Anthropic（Claude）、OpenAI（ChatGPT、Codex）没有任何关系。Claude、ChatGPT、Codex 是各自公司的商标。
