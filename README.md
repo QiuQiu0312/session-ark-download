@@ -4,20 +4,20 @@
 
 Claude 桌面版、Codex 的会话备份工具：一键备份，换账号、换电脑后一键同步，接着聊。免费使用。
 
-这个仓库只用来发布安装包。源代码公开在 [session-ark](https://github.com/QiuQiu0312/session-ark)。
+这个仓库只用来发布安装包。源代码公开在 [session-ark](https://github.com/QiuEcho/session-ark)。
 
 ## 下载
 
 | 电脑 | 下载 |
 | --- | --- |
-| Mac（Apple 芯片：M1、M2、M3、M4…） | **[SessionArk-Mac-AppleSilicon.dmg](https://github.com/QiuQiu0312/session-ark-download/releases/latest/download/SessionArk-Mac-AppleSilicon.dmg)** |
-| Mac（Intel 芯片） | **[SessionArk-Mac-Intel.dmg](https://github.com/QiuQiu0312/session-ark-download/releases/latest/download/SessionArk-Mac-Intel.dmg)** |
-| Windows（安装版，装进开始菜单） | **[SessionArk-Windows-Setup.exe](https://github.com/QiuQiu0312/session-ark-download/releases/latest/download/SessionArk-Windows-Setup.exe)** |
-| Windows（免安装版，双击就能用） | **[SessionArk-Windows-Portable.exe](https://github.com/QiuQiu0312/session-ark-download/releases/latest/download/SessionArk-Windows-Portable.exe)** |
+| Mac（Apple 芯片：M1、M2、M3、M4…） | **[SessionArk-Mac-AppleSilicon.dmg](https://github.com/QiuEcho/session-ark-download/releases/latest/download/SessionArk-Mac-AppleSilicon.dmg)** |
+| Mac（Intel 芯片） | **[SessionArk-Mac-Intel.dmg](https://github.com/QiuEcho/session-ark-download/releases/latest/download/SessionArk-Mac-Intel.dmg)** |
+| Windows（安装版，装进开始菜单） | **[SessionArk-Windows-Setup.exe](https://github.com/QiuEcho/session-ark-download/releases/latest/download/SessionArk-Windows-Setup.exe)** |
+| Windows（免安装版，双击就能用） | **[SessionArk-Windows-Portable.exe](https://github.com/QiuEcho/session-ark-download/releases/latest/download/SessionArk-Windows-Portable.exe)** |
 
 不知道 Mac 是哪种芯片：点屏幕左上角苹果菜单 →「关于本机」，「芯片」一栏写 Apple 就选 Apple 芯片版，写 Intel 就选 Intel 版。
 
-历史版本和每次的更新说明见 [Releases](https://github.com/QiuQiu0312/session-ark-download/releases)。
+历史版本和每次的更新说明见 [Releases](https://github.com/QiuEcho/session-ark-download/releases)。
 
 ## 电脑要求
 
@@ -65,5 +65,5 @@ GitHub 在国内有时会比较慢，可以换个时间再试，或者联系给�
 
 ## 说明
 
-- 会话方舟免费使用。源代码公开在 [session-ark](https://github.com/QiuQiu0312/session-ark)，使用 PolyForm 非商业许可证：个人、非商业用途可以随便用、改、分享，**禁止商用**。
+- 会话方舟免费使用。源代码公开在 [session-ark](https://github.com/QiuEcho/session-ark)，使用 PolyForm 非商业许可证：个人、非商业用途可以随便用、改、分享，**禁止商用**。
 - 会话方舟是个人开发的第三方工具，和 Anthropic（Claude）、OpenAI（ChatGPT、Codex）没有任何关系。Claude、ChatGPT、Codex 是各自公司的商标。
